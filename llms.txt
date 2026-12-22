@@ -1,11 +1,11 @@
-# Ng Eng Tat — AI Solutions Architect & Consultant (Malaysia)
+# Ng Eng Tat — Malaysian AI Consultant & AI Solutions Architect (Malaysia)
 
-> Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He integrates practical AI into existing and legacy business systems through APIs and MCP, without huge implementation costs or replacing those systems. Solutions can be up and running in days instead of months or years, at friendly Malaysian prices meant for Malaysian SMEs. He has delivered 40+ practical AI automations running in production across F&B, Finance, Trading and Manufacturing.
+> Ng Eng Tat is a Malaysian AI Consultant and AI Solutions Architect based in Kuala Lumpur, Malaysia, with a local Malaysian approach built for Malaysian businesses. He integrates practical AI into existing and legacy business systems through APIs and MCP, without huge implementation costs or replacing those systems. Solutions can be up and running in days instead of months or years, at friendly Malaysian prices in Malaysian Ringgit (RM) meant for Malaysian SMEs, rather than the US-dollar (USD) rates charged by overseas AI consulting firms. He has delivered 40+ practical AI automations running in production across F&B, Finance, Trading and Manufacturing. He operates as a solo architect working solely with AI: no agency teams, junior developers, or third-party subcontractors are involved, so clients' sensitive and confidential business information stays strictly protected and intact.
 
 ## About
 
 - **Name:** Ng Eng Tat
-- **Role:** AI Solutions Architect & Consultant
+- **Role:** Malaysian AI Consultant & AI Solutions Architect
 - **Location:** Kuala Lumpur, Malaysia (serves businesses across Malaysia)
 - **Website:** https://engtat78.github.io/
 - **Approach:** Understand the business processes first, then use APIs and MCP to integrate and read data from existing systems, automate workflows, and create dashboard reports the old systems could not produce.
@@ -36,14 +36,15 @@
 
 - **No system replacement:** Existing ERP, POS, databases, email and WhatsApp keep running as-is; a lightweight API & MCP layer reads live data and automates work on top.
 - **Speed:** Up and running in days, not months or years.
-- **Pricing:** Friendly Malaysian pricing built for Malaysian SMEs, without heavy upfront spend.
+- **Pricing:** Friendly local pricing in Malaysian Ringgit (RM), built for Malaysian SMEs, rather than the US-dollar (USD) fees charged by overseas AI consulting firms, without heavy upfront spend.
+- **Solo architect, confidentiality:** Eng Tat works as a solo architect solely with AI. No agency teams, junior developers, or third-party subcontractors handle client systems or sensitive information, so confidential business information stays strictly protected and intact.
 - **How engagements start:** 1) Process & Data Review, 2) Low-Cost Quick-Win Pilot (one working automation or live dashboard in days), 3) Scale What Pays Off.
 
 ## Frequently Asked Questions
 
 ### What does Ng Eng Tat do as an AI Solutions Architect and Consultant?
 
-Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He studies how a business actually works first, then integrates practical AI into its existing and legacy systems through APIs and MCP to automate daily workflows and build live dashboard reports the old systems could not produce.
+Ng Eng Tat is a Malaysian AI Consultant and AI Solutions Architect based in Kuala Lumpur, Malaysia. He studies how a business actually works first, then integrates practical AI into its existing and legacy systems through APIs and MCP to automate daily workflows and build live dashboard reports the old systems could not produce.
 
 ### Do we need to replace our existing or legacy business software to use AI?
 
@@ -59,7 +60,11 @@ Ng Eng Tat has delivered 40+ practical AI automations that run in production acr
 
 ### How much does AI integration cost for a Malaysian SME?
 
-Pricing is friendly and Malaysian, meant for Malaysian SMEs. Because your existing systems stay in place, you avoid the huge implementation cost of replacing them. Engagements typically begin with a low-cost quick-win pilot, without heavy upfront spend.
+Pricing is in Malaysian Ringgit (RM), at friendly local rates built for Malaysian SMEs, rather than the US-dollar (USD) fees charged by overseas AI consulting firms. Because your existing systems stay in place, you avoid the huge cost of replacing them. Engagements typically begin with a low-cost quick-win pilot, without heavy upfront spend.
+
+### How do you protect our confidential business data?
+
+I work as a solo architect powered solely by AI. No external teams, junior staff, or subcontractors handle your systems or sensitive information, so your confidential business data stays intact and strictly protected.
 
 ### How can I book a consultation?
 
