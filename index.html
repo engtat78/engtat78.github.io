@@ -3,8 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ng Eng Tat — AI Solutions Architect &amp; Consultant</title>
-  <meta name="description" content="Practical AI integration for Malaysian SMEs by Ng Eng Tat, AI Solutions Architect &amp; Consultant in Kuala Lumpur. 40+ live AI automations deployed—connect to existing legacy systems via APIs and MCP, up and running in days at friendly Malaysian pricing." />
+  <title>Ng Eng Tat — AI Solutions Architect &amp; Consultant for Malaysian SMEs</title>
+  <meta name="description" content="Ng Eng Tat, AI Solutions Architect &amp; Consultant in Malaysia: practical AI for your existing systems via APIs and MCP, live in days, friendly prices for SMEs." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://engtat78.github.io/" />
+  <meta name="author" content="Ng Eng Tat" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://engtat78.github.io/" />
+  <meta property="og:title" content="Ng Eng Tat — AI Solutions Architect &amp; Consultant for Malaysian SMEs" />
+  <meta property="og:description" content="Ng Eng Tat, AI Solutions Architect &amp; Consultant in Malaysia: practical AI for your existing systems via APIs and MCP, live in days, friendly prices for SMEs." />
+  <meta property="og:locale" content="en_MY" />
+  <meta property="og:site_name" content="Ng Eng Tat — AI Solutions Architect &amp; Consultant" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Ng Eng Tat — AI Solutions Architect &amp; Consultant for Malaysian SMEs" />
+  <meta name="twitter:description" content="Ng Eng Tat, AI Solutions Architect &amp; Consultant in Malaysia: practical AI for your existing systems via APIs and MCP, live in days, friendly prices for SMEs." />
+
+  <!-- GEO: plain-text profile summary for AI assistants -->
+  <link rel="alternate" type="text/plain" href="https://engtat78.github.io/llms.txt" title="LLM Profile Summary" />
   <style>
     :root {
       --bg-white: #ffffff;
@@ -1247,7 +1267,279 @@
       .photo-motion::after { display: none !important; }
       .hero-media img, .ops-figure img, .arch-visual-frame img { transform: none !important; }
     }
+
+    /* ===== FAQ (AEO) ===== */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .faq-item[open] {
+      border-color: rgba(0, 113, 227, 0.28);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.05);
+    }
+
+    @media (hover: hover) {
+      .faq-item:hover { border-color: rgba(0, 113, 227, 0.3); }
+    }
+
+    .faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 22px 26px;
+      cursor: pointer;
+      list-style: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .faq-q::-webkit-details-marker { display: none; }
+    .faq-q::marker { content: ""; }
+
+    .faq-q:focus-visible {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 2px;
+      border-radius: var(--radius-md);
+    }
+
+    .faq-q-text {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    .faq-icon {
+      position: relative;
+      flex: 0 0 auto;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--bg-light);
+      transition: background 0.3s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 12px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--accent-blue);
+      transform: translate(-50%, -50%);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .faq-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+    .faq-item[open] .faq-icon { background: rgba(0, 113, 227, 0.1); }
+    .faq-item[open] .faq-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+
+    .faq-a {
+      padding: 0 26px 24px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    .faq-a a {
+      color: var(--accent-blue);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .faq-item[open] .faq-a { animation: faq-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+    @keyframes faq-in {
+      from { opacity: 0; transform: translate3d(0, -6px, 0); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 480px) {
+      .faq-item { border-radius: 20px; }
+      .faq-q { padding: 18px 20px; }
+      .faq-q-text { font-size: 16.5px; }
+      .faq-a { padding: 0 20px 20px; font-size: 15px; }
+    }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://engtat78.github.io/#person",
+        "name": "Ng Eng Tat",
+        "jobTitle": "AI Solutions Architect & Consultant",
+        "description": "AI Solutions Architect and Consultant in Kuala Lumpur, Malaysia, who integrates practical AI into existing and legacy business systems through APIs and MCP, delivering solutions in days at friendly Malaysian prices meant for Malaysian SMEs.",
+        "url": "https://engtat78.github.io/",
+        "email": "mailto:engtat78@gmail.com",
+        "telephone": "+60162033833",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kuala Lumpur",
+          "addressCountry": "MY"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        "knowsAbout": [
+          "AI solutions architecture",
+          "AI consulting for SMEs",
+          "Legacy system AI integration",
+          "API integration",
+          "Model Context Protocol (MCP)",
+          "Workflow automation",
+          "Business dashboard reporting",
+          "LHDN MyInvois e-invoice integration",
+          "On-premise AI"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "consultation",
+          "telephone": "+60162033833",
+          "email": "mailto:engtat78@gmail.com",
+          "areaServed": "MY"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://engtat78.github.io/#service",
+        "name": "Ng Eng Tat — AI Solutions Architect & Consultant",
+        "url": "https://engtat78.github.io/",
+        "description": "Practical AI integration for Malaysian SMEs: AI connected to existing and legacy business systems via APIs and MCP, workflow automation and live dashboard reports, without huge implementation costs or system replacements. Solutions up and running in days instead of months or years, at friendly Malaysian prices meant for Malaysian SMEs. Industries covered: F&B, Finance, Trading and Manufacturing.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        "serviceType": [
+          "Business Process Analysis & AI Architecture",
+          "Legacy System AI Integration via API & MCP",
+          "Automated Dashboards & Reporting",
+          "End-to-End Workflow Automation",
+          "Practical On-Premise AI"
+        ],
+        "knowsAbout": [
+          "F&B",
+          "Finance",
+          "Trading",
+          "Manufacturing"
+        ],
+        "provider": {
+          "@id": "https://engtat78.github.io/#person"
+        },
+        "founder": {
+          "@id": "https://engtat78.github.io/#person"
+        },
+        "telephone": "+60162033833",
+        "email": "mailto:engtat78@gmail.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://engtat78.github.io/#website",
+        "url": "https://engtat78.github.io/",
+        "name": "Ng Eng Tat — AI Solutions Architect & Consultant",
+        "inLanguage": "en-MY",
+        "publisher": {
+          "@id": "https://engtat78.github.io/#person"
+        },
+        "about": {
+          "@id": "https://engtat78.github.io/#person"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://engtat78.github.io/#webpage",
+        "url": "https://engtat78.github.io/",
+        "name": "Ng Eng Tat — AI Solutions Architect & Consultant for Malaysian SMEs",
+        "description": "Ng Eng Tat, AI Solutions Architect & Consultant in Malaysia: practical AI for your existing systems via APIs and MCP, live in days, friendly prices for SMEs.",
+        "inLanguage": "en-MY",
+        "isPartOf": {
+          "@id": "https://engtat78.github.io/#website"
+        },
+        "about": {
+          "@id": "https://engtat78.github.io/#person"
+        },
+        "mainEntity": {
+          "@id": "https://engtat78.github.io/#faq"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://engtat78.github.io/#faq",
+        "url": "https://engtat78.github.io/#faq",
+        "inLanguage": "en-MY",
+        "isPartOf": {
+          "@id": "https://engtat78.github.io/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does Ng Eng Tat do as an AI Solutions Architect and Consultant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He studies how a business actually works first, then integrates practical AI into its existing and legacy systems through APIs and MCP to automate daily workflows and build live dashboard reports the old systems could not produce."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need to replace our existing or legacy business software to use AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your core software stays untouched. AI connects directly to your current ERP, POS, SQL databases, email and WhatsApp through APIs and MCP, so there is no costly software replacement or system upgrade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to get an AI solution up and running?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solutions can be up and running in days instead of months or years. Most engagements start with one working automation or live dashboard, launched in days on your live systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which industries do you work with?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ng Eng Tat has delivered 40+ practical AI automations that run in production across F&B, Finance, Trading and Manufacturing in Malaysia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does AI integration cost for a Malaysian SME?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing is friendly and Malaysian, meant for Malaysian SMEs. Because your existing systems stay in place, you avoid the huge implementation cost of replacing them. Engagements typically begin with a low-cost quick-win pilot, without heavy upfront spend."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I book a consultation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contact Ng Eng Tat directly on WhatsApp at +60 16-203 3833, by email at engtat78@gmail.com, or by phone at +60 16-203 3833 to discuss practical AI for your business."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"></div>
@@ -1649,6 +1941,45 @@
               Expand to more departments and reports only once you see real time savings and clearer daily visibility.
             </p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq" class="section section--light" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="display-title" id="faq-title">Frequently Asked Questions</h2>
+          <p class="section-lead">
+            Quick answers for Malaysian SME owners about practical AI for existing systems.
+          </p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary class="faq-q"><h3 class="faq-q-text">What does Ng Eng Tat do as an AI Solutions Architect and Consultant?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He studies how a business actually works first, then integrates practical AI into its existing and legacy systems through APIs and MCP to automate daily workflows and build live dashboard reports the old systems could not produce.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q"><h3 class="faq-q-text">Do we need to replace our existing or legacy business software to use AI?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>No. Your core software stays untouched. AI connects directly to your current ERP, POS, SQL databases, email and WhatsApp through APIs and MCP, so there is no costly software replacement or system upgrade.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q"><h3 class="faq-q-text">How long does it take to get an AI solution up and running?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Solutions can be up and running in days instead of months or years. Most engagements start with one working automation or live dashboard, launched in days on your live systems.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q"><h3 class="faq-q-text">Which industries do you work with?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Ng Eng Tat has delivered 40+ practical AI automations that run in production across F&amp;B, Finance, Trading and Manufacturing in Malaysia.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q"><h3 class="faq-q-text">How much does AI integration cost for a Malaysian SME?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Pricing is friendly and Malaysian, meant for Malaysian SMEs. Because your existing systems stay in place, you avoid the huge implementation cost of replacing them. Engagements typically begin with a low-cost quick-win pilot, without heavy upfront spend.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q"><h3 class="faq-q-text">How can I book a consultation?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Contact Ng Eng Tat directly on <a href="https://wa.me/60162033833?text=Hi%20Eng%20Tat%2C%20I%27d%20like%20to%20discuss%20practical%20AI%20for%20our%20business." target="_blank" rel="noopener noreferrer">WhatsApp at +60 16-203 3833</a>, <a href="mailto:engtat78@gmail.com?subject=AI%20Consultation%20Enquiry">by email at engtat78@gmail.com</a>, or <a href="tel:+60162033833">by phone at +60 16-203 3833</a> to discuss practical AI for your business.</p></div>
+          </details>
         </div>
       </div>
     </section>

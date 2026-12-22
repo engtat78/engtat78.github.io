@@ -1,0 +1,78 @@
+# Ng Eng Tat — AI Solutions Architect & Consultant (Malaysia)
+
+> Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He integrates practical AI into existing and legacy business systems through APIs and MCP, without huge implementation costs or replacing those systems. Solutions can be up and running in days instead of months or years, at friendly Malaysian prices meant for Malaysian SMEs. He has delivered 40+ practical AI automations running in production across F&B, Finance, Trading and Manufacturing.
+
+## About
+
+- **Name:** Ng Eng Tat
+- **Role:** AI Solutions Architect & Consultant
+- **Location:** Kuala Lumpur, Malaysia (serves businesses across Malaysia)
+- **Website:** https://engtat78.github.io/
+- **Approach:** Understand the business processes first, then use APIs and MCP to integrate and read data from existing systems, automate workflows, and create dashboard reports the old systems could not produce.
+
+## Services
+
+- **Business Process Analysis & AI Architecture:** Maps how the team actually works on the ground first, then designs practical AI where it saves the most time and money.
+- **Legacy System AI Integration (API & MCP):** Connects AI directly to existing ERP, POS, SQL databases, email and WhatsApp via APIs and MCP, with no costly software replacement.
+- **Reports Never Possible Before:** Combines live data trapped across different systems into automated dashboards, morning briefings and exception alerts.
+- **End-to-End Workflow Automation:** Eliminates repetitive manual data entry, spreadsheet compilation, reconciliations, and routine customer or vendor follow-ups.
+- **Practical On-Premise AI:** Affordable local AI pipelines for site operations, server health, CCTV and security monitoring, using existing hardware.
+
+## Industries Covered
+
+- F&B
+- Finance
+- Trading
+- Manufacturing
+
+## Example Work Delivered
+
+- Automated sales and executive dashboards: legacy POS and ERP systems connected to live dashboards and automated morning executive briefings, including personalised daily sales reports emailed automatically to nearly 30 salespeople.
+- Finance, LHDN e-invoice and reconciliation: Malaysia's LHDN MyInvois e-invoice API, delivery platform statements, bank statements and legacy ERPs integrated to catch revenue gaps, flag unposted cost adjustments and reconcile multi-branch accounts automatically.
+- 54-outlet POS and data migration: automated data clean-up for opening stock balances, 65,000+ loyalty members and 37,000+ vouchers during a live multi-outlet POS switchover, plus a WhatsApp support tracker that logs store issues automatically.
+- Customer service, HR and IT operations: automated WhatsApp and email helpdesk triage, customer inquiry reply drafts backed by live ERP stock and pricing, automated outlet timesheets, and daily server security, backup and CCTV health alerts.
+
+## Approach & Pricing
+
+- **No system replacement:** Existing ERP, POS, databases, email and WhatsApp keep running as-is; a lightweight API & MCP layer reads live data and automates work on top.
+- **Speed:** Up and running in days, not months or years.
+- **Pricing:** Friendly Malaysian pricing built for Malaysian SMEs, without heavy upfront spend.
+- **How engagements start:** 1) Process & Data Review, 2) Low-Cost Quick-Win Pilot (one working automation or live dashboard in days), 3) Scale What Pays Off.
+
+## Frequently Asked Questions
+
+### What does Ng Eng Tat do as an AI Solutions Architect and Consultant?
+
+Ng Eng Tat is an AI Solutions Architect and Consultant based in Kuala Lumpur, Malaysia. He studies how a business actually works first, then integrates practical AI into its existing and legacy systems through APIs and MCP to automate daily workflows and build live dashboard reports the old systems could not produce.
+
+### Do we need to replace our existing or legacy business software to use AI?
+
+No. Your core software stays untouched. AI connects directly to your current ERP, POS, SQL databases, email and WhatsApp through APIs and MCP, so there is no costly software replacement or system upgrade.
+
+### How long does it take to get an AI solution up and running?
+
+Solutions can be up and running in days instead of months or years. Most engagements start with one working automation or live dashboard, launched in days on your live systems.
+
+### Which industries do you work with?
+
+Ng Eng Tat has delivered 40+ practical AI automations that run in production across F&B, Finance, Trading and Manufacturing in Malaysia.
+
+### How much does AI integration cost for a Malaysian SME?
+
+Pricing is friendly and Malaysian, meant for Malaysian SMEs. Because your existing systems stay in place, you avoid the huge implementation cost of replacing them. Engagements typically begin with a low-cost quick-win pilot, without heavy upfront spend.
+
+### How can I book a consultation?
+
+Contact Ng Eng Tat directly on WhatsApp at +60 16-203 3833, by email at engtat78@gmail.com, or by phone at +60 16-203 3833 to discuss practical AI for your business.
+
+## Contact
+
+- **WhatsApp:** https://wa.me/60162033833 (+60 16-203 3833)
+- **Email:** engtat78@gmail.com
+- **Phone:** +60 16-203 3833
+- **Website:** https://engtat78.github.io/
+
+## Optional
+
+- [Sitemap](https://engtat78.github.io/sitemap.xml)
+- [Robots](https://engtat78.github.io/robots.txt)
